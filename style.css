@@ -1,0 +1,39 @@
+.nav{
+background-color:#887779 ;
+padding:0 ;
+display:flex ;
+justify-content:space-between ;
+align-items: center;
+}
+
+.menu-icon{
+	display: none;
+	cursor: pointer;
+	flex-direction: column;
+	gap: 5px;
+}
+
+.side-menu {
+	background-color:#887779;
+	display: none;
+	padding:0 ;
+	font: 0;
+} 
+
+.menu-icon {
+	display: none;
+}
+
+body {
+	background-color:lightblue ;
+
+}
+.hamburger{
+	display: none;
+	cursor: pointer;
+	flex-direction: column;
+	gap:5px ;
+}
+.hamburger span{
+	
+}
